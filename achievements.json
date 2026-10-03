@@ -488,5 +488,15 @@
     "status": "Unreviewed · Preprint",
     "source": "https://arxiv.org/abs/2605.28781",
     "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-22",
+    "title": "Griffiths’ conjecture",
+    "ai": "Not disclosed + Yun-Heng Du + Song-Yan Xie",
+    "tier": "major",
+    "summary": "Griffiths’ conjecture asserted that every ample holomorphic vector bundle admits a smooth Griffiths-positive Hermitian metric. A rank-two ample bundle on an abelian surface with no smooth Griffiths-semipositive metric provides a counterexample; the preprint remains unreviewed.",
+    "status": "Unreviewed · Preprint",
+    "source": "https://arxiv.org/abs/2609.26504",
+    "vibemathed_significance": 55
   }
 ]
