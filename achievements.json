@@ -498,5 +498,2485 @@
     "status": "Unreviewed · Preprint",
     "source": "https://arxiv.org/abs/2609.26504",
     "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-23",
+    "title": "L = RL = BPL",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "The logspace derandomization problem asks whether randomness expands the power of computations using logarithmic memory. The reported proof simulates polynomial-time randomized logspace algorithms deterministically in logarithmic space, establishing L = RL = BPL.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Exact-Derandomization-of-Logarithmic-Space-L-equals-RL-equals-BPL-September-23-2026/paper.pdf",
+    "vibemathed_significance": 65
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Eisenbud-Green-Harris conjecture (char. 0)",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Eisenbud–Green–Harris conjecture predicts that replacing a regular sequence by pure powers can preserve a homogeneous ideal’s Hilbert function. The reported proof establishes the characteristic-zero case without restrictions on degree growth; positive characteristic remains open.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Commuting-Division-Coefficient-Forms-and-the-Artinian-Eisenbud-Green-Harris-Conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Unique Games Conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "The Unique Games Conjecture predicts that distinguishing almost satisfiable permutation constraints from highly unsatisfiable ones is NP-hard. The reported reduction establishes this hardness for every prescribed completeness and soundness gap.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Unique-Games-Theorem-September-23-2026/paper.pdf",
+    "vibemathed_significance": 74
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Sandier-Serfaty conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Sandier–Serfaty conjecture predicts that the triangular lattice minimizes renormalized energy for planar Coulomb systems. The reported proof establishes the minimum among all admissible configurations, without periodicity or separation assumptions.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Triangular-minimality-for-planar-Coulomb-renormalized-energy-September-23-2026/paper.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Hadwiger’s conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "Hadwiger’s conjecture states that every graph contains a complete graph minor at least as large as its chromatic number. The reported construction gives counterexamples even among graphs with no independent set of three vertices.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-counterexample-to-Hadwigers-conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 70
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Higher-dimensional distinct distances",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Erdős’s higher-dimensional distinct-distance problem asks how few distances a finite point set can determine. The reported lower bound matches the grid construction up to a dimension-dependent constant in every dimension at least three.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-higher-dimensional-Erdos-distinct-distances-conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Zarankiewicz crossing-number conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The Zarankiewicz conjecture gives an exact formula for the minimum number of crossings in drawings of complete bipartite graphs. The reported proof establishes the formula for every pair of part sizes.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-crossing-number-of-complete-bipartite-graphs-September-23-2026/paper.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Banach’s simple Lebesgue spectrum problem",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Banach’s spectrum problem asks whether an invertible measure-preserving transformation can have simple Lebesgue spectrum. The reported construction realizes it as a smooth volume-preserving diffeomorphism of the three-dimensional torus.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-smooth-three-torus-diffeomorphism-with-simple-Lebesgue-spectrum-September-23-2026/paper.pdf",
+    "vibemathed_significance": 52
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Small Cohen-Macaulay module conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The small Cohen–Macaulay module conjecture predicts a finitely generated module with maximal depth over every complete local domain. A reported three-dimensional characteristic-zero domain admits no such module, providing a counterexample.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-Complete-Local-Domain-Without-a-Small-Cohen-Macaulay-Module-September-23-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Margulis-Platonov conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Margulis–Platonov conjecture describes normal subgroups of rational points of simply connected algebraic groups through local data. The reported proof establishes this description over number fields.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Margulis-Platonov-conjecture-over-number-fields-September-23-2026/paper.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Generator problem for von Neumann algebras",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The generator problem asks whether every von Neumann algebra with separable predual is generated by one operator. The reported proof settles the type II₁ factor case and, through known reductions, the general problem.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Relative-generation-and-the-generator-problem-for-finite-factors-September-23-2026/paper.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Residual finiteness of hyperbolic groups",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "Residual finiteness asks whether every nontrivial group element can be detected in a finite quotient. A reported torsion-free hyperbolic group fails this property, answering the long-standing question for hyperbolic groups negatively.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/a-torsion-free-hyperbolic-group-that-is-not-residually-finite-September-23-2026/paper.pdf",
+    "vibemathed_significance": 66
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Kaplansky’s quasitrace problem (QT = T)",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Kaplansky’s quasitrace problem asks whether every quasitrace on a C*-algebra is a trace. The reported construction gives a unital algebra whose normalized quasitraces all fail additivity, disproving the statement.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-counterexample-to-Kaplanskys-quasitrace-conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-23",
+    "title": "FPRAS for perfect matchings in general graphs",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Counting perfect matchings efficiently was known for bipartite graphs but remained open for general graphs. The reported randomized algorithm approximates the count to any prescribed relative accuracy in polynomial time.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-Fully-Polynomial-Randomized-Approximation-Scheme-for-Perfect-Matchings-in-General-Graphs-September-23-2026/main.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Connes rigidity for property (T) lattices",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Connes’ rigidity question asks whether groups are determined by their group von Neumann algebras. The reported proof establishes rigidity for a class of property-(T) lattices; arbitrary property-(T) groups remain outside its scope.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Arithmeticity-of-twisted-finite-correspondences-for-lattices-over-local-fields-September-23-2026/paper.pdf",
+    "vibemathed_significance": 44
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Separable quotient problem",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The separable quotient problem asks whether every infinite-dimensional Banach space has an infinite-dimensional separable quotient. The reported results give a counterexample under the continuum hypothesis and a positive answer under a large-cardinal assumption, yielding relative independence from ZFC.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Relative-independence-of-the-separable-quotient-problem-September-23-2026/paper.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Finitely presented simple amenable group",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The simple amenable group problem asks whether an infinite group can be both finitely presented, simple, and amenable. A reported polygon-exchange construction produces such a group.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/An-Infinite-Finitely-Presented-Simple-Amenable-Group-September-23-2026/paper.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-23",
+    "title": "GNRS conjecture: planar and bounded treewidth",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The GNRS conjecture predicts bounded-distortion embeddings into L₁ for graph metrics in each proper minor-closed family. The reported proofs settle planar graphs and graphs of bounded treewidth; the general conjecture remains open.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Planar-Graph-Metrics-Embed-into-L1-with-Constant-Distortion-September-23-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Kaplansky zero-divisor conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "Kaplansky’s zero-divisor conjecture states that group rings of torsion-free groups have no zero divisors. A reported finitely presented torsion-free group has a group ring over the two-element field containing nonzero elements whose product is zero.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-Torsion-Free-Group-Algebra-with-Zero-Divisors-September-23-2026/paper.pdf",
+    "vibemathed_significance": 62
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Strong thin tree conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The strong thin tree conjecture asks for a spanning tree that crosses every cut only a small fraction as often as the original graph. The reported proof establishes the required inverse-connectivity bound with a universal constant.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-strong-thin-tree-conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Campana’s abelianity conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Campana’s abelianity conjecture predicts that special compact Kähler manifolds have virtually abelian fundamental groups. The reported proof establishes the statement in every dimension.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-abelianity-conjecture-for-special-compact-Kahler-manifolds-September-23-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Hypercube Ramsey conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The hypercube Ramsey conjecture predicts that the Ramsey number of an n-dimensional cube grows linearly in its number of vertices. The reported upper bound matches the known lower bound up to a constant.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-hypercube-Ramsey-number-has-linear-order-September-23-2026/paper.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-23",
+    "title": "CPT with counting does not capture PTIME",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Choiceless polynomial time with counting was proposed as a logic capable of expressing all polynomial-time queries on unordered structures. A reported polynomial-time linear-system problem cannot be expressed in it, disproving that possibility.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Choiceless-polynomial-time-with-counting-does-not-capture-polynomial-time-September-23-2026/paper.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Strong Kadison-Kastler conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The strong Kadison–Kastler conjecture predicts that sufficiently close von Neumann algebras are conjugate by a unitary close to the identity. The reported proof establishes a bound uniform across algebras and representations.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Universal-strong-Kadison-Kastler-stability-September-23-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Log-Brunn-Minkowski conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The log-Brunn–Minkowski conjecture predicts a volume inequality for geometric interpolation of symmetric convex bodies. The reported proof establishes the inequality in every dimension and its symmetric Lₚ consequences.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-logarithmic-Brunn-Minkowski-conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Nearby Lagrangian conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "The nearby Lagrangian conjecture predicts that every closed exact Lagrangian in a cotangent bundle is Hamiltonian isotopic to the zero section. A reported simply connected example violates this conclusion.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-counterexample-to-the-nearby-Lagrangian-conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 62
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Kadison-Ringrose conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Kadison–Ringrose conjecture predicts vanishing bounded Hochschild cohomology for von Neumann algebras. The reported proof establishes vanishing in every degree at least two, completing the statement with the known degree-one theorem.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Vanishing-of-higher-bounded-Hochschild-cohomology-September-23-2026/paper.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Rokhlin’s multiple-mixing problem",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "Rokhlin’s multiple-mixing problem asks whether mixing of pairs implies mixing of every finite number of events. The reported proof establishes this implication for invertible probability-preserving transformations.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Rokhlins-multiple-mixing-problem-for-one-transformation-September-23-2026/paper.pdf",
+    "vibemathed_significance": 62
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Polyakov’s conjecture for 2D O(n) models",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "Polyakov’s conjecture predicts exponential decay of correlations in two-dimensional O(n) spin models for n at least three. The reported proof establishes this decay at every finite inverse temperature.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Exponential-decay-in-two-dimensional-classical-On-models-September-23-2026/paper.pdf",
+    "vibemathed_significance": 62
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Deligne-Drinfeld conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Deligne–Drinfeld conjecture predicts that the Grothendieck–Teichmüller Lie algebra is freely generated in odd weights. The reported proof establishes the proposed generators and Lie algebra structure.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Deligne-Drinfeld-conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Auslander-Reiten conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Auslander–Reiten conjecture predicts projectivity for modules with specified vanishing self-extensions and extensions into the algebra. A reported finite-dimensional algebra has a nonprojective module satisfying these conditions, providing a counterexample.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/An-explicit-counterexample-to-the-Auslander-Reiten-conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-23",
+    "title": "RWRE ballisticity conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The ballisticity conjecture asks whether a random walk in an independent uniformly elliptic environment that escapes in a direction must have positive speed. The reported proof establishes the implication in dimensions at least two.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Directional-transience-implies-ballisticity-September-23-2026/paper.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Donaldson’s tamed-to-compatible conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Donaldson’s conjecture asks whether an almost complex structure on a closed four-manifold tamed by a symplectic form also admits a compatible symplectic form. The reported proof establishes this implication.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Taming-implies-compatibility-on-four-manifolds-September-23-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Serre’s positivity conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Serre’s positivity conjecture predicts positive intersection multiplicity when two modules over a regular local ring meet in the expected dimension. The reported proof covers the previously unresolved ramified mixed-characteristic case.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Positivity-of-Serres-Intersection-Multiplicity-September-23-2026/paper.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Ryser’s conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Ryser’s conjecture predicts a bound on the number of vertices needed to meet every edge of a multipartite hypergraph. Reported intersecting examples exceed the proposed bound, disproving the conjecture.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-Counterexample-to-Rysers-Covering-Conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Gottschalk surjunctivity",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Gottschalk’s surjunctivity conjecture states that an injective cellular automaton over any group is surjective. Reported group-ring constructions yield injective automata that are not surjective, providing counterexamples.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-Counterexample-to-Kaplanskys-Direct-Finiteness-Conjecture-in-Characteristic-Two-September-23-2026/paper.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Purely cosmetic surgery conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The purely cosmetic surgery conjecture predicts that distinct surgeries on a nontrivial knot cannot yield orientation-preservingly homeomorphic manifolds. The reported proof establishes the statement for every knot in the three-sphere.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Purely-Cosmetic-Surgery-on-Knots-in-the-Three-Sphere-September-23-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Almost-everywhere regularity of varifolds",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The regularity problem asks whether a stationary integral varifold is smooth at almost every point with respect to its own dimensional measure. The reported proof establishes this in every dimension and codimension.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Almost-everywhere-regularity-of-stationary-integral-varifolds-September-23-2026/paper.pdf",
+    "vibemathed_significance": 58
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Alperin weight conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Alperin’s weight conjecture predicts equality between modular irreducible character counts and local weight counts in finite-group blocks. The reported proof establishes the equality for every finite group and prime.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Blockwise-Alperin-Weight-Conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Cardy’s formula on the square lattice",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Cardy’s formula predicts a conformally invariant limit for critical percolation crossing probabilities. The reported proof establishes the formula for bond percolation on the square lattice in Jordan domains.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Square-lattice-FK-interfaces-and-nested-loops-for-1-leq-q-lt-4-September-23-2026/paper.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Counting common bases of two matroids",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The common-base counting problem asks for efficient approximation of the number of bases shared by two matroids. The reported randomized algorithm achieves arbitrary relative accuracy using polynomially many independence-oracle queries.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Approximate-counting-of-common-bases-of-two-matroids-September-23-2026/main.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Rohde-Schramm FK-to-SLE conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The Rohde–Schramm conjecture predicts SLE scaling limits for critical random-cluster interfaces. The reported proofs cover square-lattice models with cluster weight from one through four; other lattices and parts of the below-one regime remain outside their scope.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Square-lattice-FK-interfaces-and-nested-loops-for-1-leq-q-lt-4-September-23-2026/paper.pdf",
+    "vibemathed_significance": 52
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Dixmier’s unitarizability problem",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Dixmier’s unitarizability problem asks whether groups whose uniformly bounded representations can all be made unitary must be amenable. The reported proof establishes this equivalence for every discrete group.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Unitarizability-Implies-Amenability-for-Countable-Groups-September-23-2026/paper.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Boone-Higman conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The Boone–Higman conjecture predicts that every finitely generated group with decidable word problem embeds in a finitely presented simple group. The reported construction establishes the embedding and the resulting characterization.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Finite-algebraic-envelopes-and-the-Boone-Higman-conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Nagata’s conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "Nagata’s conjecture bounds the multiplicities a plane curve can have at very general points in terms of its degree. The reported proof establishes the predicted bound for every number of points at least ten.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Nagatas-Conjecture-for-Plane-Curves-September-23-2026/main.pdf",
+    "vibemathed_significance": 62
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Kobayashi canonical-ampleness conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Kobayashi’s conjecture predicts that a compact Kähler manifold admitting no nonconstant entire curves has ample canonical bundle. The reported proof establishes this conclusion and therefore projectivity.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Canonical-ampleness-of-compact-hyperbolic-Kahler-manifolds-September-23-2026/canonical-ampleness.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Kadison similarity problem",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Kadison’s similarity problem asks whether every bounded representation of a C*-algebra is similar to a representation preserving adjoints. The reported proof establishes the statement for arbitrary unital C*-algebras.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Kadisons-similarity-theorem-through-uniform-derivation-estimates-September-23-2026/paper.pdf",
+    "vibemathed_significance": 58
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Calderon problem for L-infinity conductivities",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Calderón’s inverse problem asks whether boundary measurements determine an electrical conductivity. Reported distinct bounded, uniformly positive conductivities have identical boundary operators, disproving uniqueness at this low regularity.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Nonuniqueness-for-Bounded-Measurable-Scalar-Conductivities-in-Three-Dimensions-September-23-2026/paper.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Harary-Hill conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The Harary–Hill conjecture gives an exact formula for the crossing number of a complete graph. The reported proof establishes the formula for every graph order.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-crossing-number-of-complete-graphs-September-23-2026/paper.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Kurosh problem for division rings",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Kurosh’s problem asks whether a division ring algebraic over its center must be locally finite. A reported characteristic-zero division ring generated by two elements is algebraic but infinite-dimensional over its center, giving a counterexample.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-Counterexample-to-Kuroshs-Division-Ring-Problem-September-23-2026/paper.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Euclidean Ramsey classification",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Euclidean Ramsey theory asks which finite configurations must appear monochromatically in every finite coloring of a sufficiently large Euclidean space. The reported proof gives an algebraic characterization of all such configurations.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-classification-of-finite-Euclidean-Ramsey-configurations-September-23-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Yau’s nodal-set conjecture (smooth)",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Yau’s nodal-set conjecture predicts that eigenfunction zero-set measure grows proportionally to the square root of the eigenvalue. Reported smooth metrics in dimensions at least three violate the proposed upper bound.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Smooth-counterexamples-to-Yaus-nodal-upper-bound-in-dimensions-three-and-four-September-23-2026/paper.pdf",
+    "vibemathed_significance": 58
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Closed surfaces isometrically into R4",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The isometric immersion problem asks whether every closed smooth Riemannian surface can be immersed in four-dimensional Euclidean space without changing its metric. The reported proof establishes this, allowing self-intersections.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Smooth-isometric-immersions-of-closed-surfaces-into-Euclidean-four-space-September-23-2026/paper.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Gromov-Lawson aspherical conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The Gromov–Lawson conjecture predicts that closed aspherical manifolds admit no positive-scalar-curvature metric. The reported proof establishes the obstruction in every dimension.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Positive-scalar-curvature-forces-rational-inessentiality-September-23-2026/paper.pdf",
+    "vibemathed_significance": 60
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Anderson extended states, d >= 3 (Simon’s Problem 1)",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "The Anderson extended-state problem asks whether weak disorder allows delocalized quantum states in dimensions at least three. The reported proof establishes nonzero absolutely continuous spectrum in a fixed energy interval for sufficiently weak disorder.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Absolutely-Continuous-Spectrum-for-Weak-Disorder-Anderson-Models-in-Dimensions-at-Least-Three-September-23-2026/paper.pdf",
+    "vibemathed_significance": 65
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Eilenberg-Ganea conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The Eilenberg–Ganea conjecture predicts a two-dimensional classifying space for every group of cohomological dimension two. A reported residually finite group requires dimension three, providing a counterexample.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-finitely-generated-counterexample-to-the-Eilenberg-Ganea-conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Erdős Problem #3",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "Erdős’s arithmetic-progression conjecture states that a set of positive integers with divergent reciprocal sum contains arbitrarily long arithmetic progressions. The reported quantitative density bound establishes this statement.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/paper.pdf",
+    "vibemathed_significance": 65
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Circulant Hadamard conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The circulant Hadamard conjecture predicts that no nontrivial circulant plus-or-minus-one orthogonal matrix has order greater than four. The reported proof restricts the possible orders to one and four.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-circulant-Hadamard-conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Nakayama conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Nakayama’s conjecture predicts that a finite-dimensional algebra with infinite dominant dimension is self-injective. A reported algebra has the required projective injective resolution but is not self-injective, disproving the conjecture.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-counterexample-to-Tachikawas-second-conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Blaschke conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The Blaschke conjecture classifies closed Riemannian manifolds whose injectivity radius equals their diameter. The reported proof shows that each is a standard rank-one symmetric space up to scale.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-metric-Blaschke-theorem-September-23-2026/paper.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Falconer distance conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Falconer’s distance conjecture predicts that a set of Hausdorff dimension greater than half the ambient dimension determines a positive-measure set of distances. The reported proof establishes the statement in every dimension at least two.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Falconer-distance-conjecture-in-all-dimensions-September-23-2026/paper.pdf",
+    "vibemathed_significance": 60
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Little finitistic dimension conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The little finitistic dimension conjecture predicts a uniform bound on finite projective dimensions over each finite-dimensional algebra. A reported complex algebra has modules with arbitrarily large finite projective dimension, disproving the conjecture.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/An-algebra-of-infinite-little-finitistic-dimension-September-23-2026/paper.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Sinai’s standard map entropy conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Sinai’s conjecture predicts positive metric entropy for the standard map at sufficiently large parameters. The reported proof establishes this throughout a large-parameter range; it does not establish ergodicity of the whole map.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Positive-Metric-Entropy-for-the-Standard-Map-at-Large-Parameters-September-23-2026/paper.pdf",
+    "vibemathed_significance": 58
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Free group factor isomorphism problem",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "The free group factor problem asks whether operator algebras associated with free groups of different ranks are isomorphic. The reported construction identifies the rank-two and rank-three factors, implying that all interpolated free group factors are isomorphic.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/An-isomorphism-of-the-free-group-factors-September-23-2026/An-isomorphism-of-the-free-group-factors-September-23-2026.pdf",
+    "vibemathed_significance": 68
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Goldfeld’s conjecture for quadratic twists",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Goldfeld’s conjecture predicts that half the quadratic twists of any rational elliptic curve have rank zero and half have rank one. The reported proof establishes the analytic-rank densities and agreement with algebraic rank on a density-one set.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Goldfelds-analytic-density-conjecture-and-the-2-converse-for-elliptic-curves-September-23-2026/paper.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Toms-Winter conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Toms–Winter conjecture links finite nuclear dimension, absorption of the Jiang–Su algebra, and strict comparison for simple nuclear C*-algebras. The reported proof establishes the remaining implication from strict comparison to absorption.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Cuntz-comparison-and-Jiang-Su-absorption-September-23-2026/paper.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Sidorenko’s conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Sidorenko’s conjecture predicts that every bipartite graph appears at least as often as in a random graph of the same edge density. A reported bipartite incidence graph and host graph violate this inequality.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-counterexample-to-Sidorenkos-conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 52
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Universal optimality of the triangular lattice",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Universal optimality asks whether the triangular lattice minimizes energy for every completely monotone function of squared distance. The reported proof establishes this among all planar configurations of the same density.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Universal-optimality-of-the-triangular-lattice-September-23-2026/paper.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Kadison-Kaplansky conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The Kadison–Kaplansky conjecture predicts that the reduced C*-algebra of a torsion-free group contains no nontrivial projections. A reported group has a projection of trace strictly between zero and one, disproving the conjecture.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-Torsion-Free-Counterexample-to-the-Kadison-Kaplansky-Projection-Conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-09-23",
+    "title": "LeBrun-Salamon conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The LeBrun–Salamon conjecture predicts that every positive quaternionic Kähler manifold is a symmetric Wolf space. The reported classification of contact Fano manifolds establishes this consequence.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Contact-Fano-manifolds-and-the-LeBrun-Salamon-conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 56
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Fourier convergence in L log L",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The endpoint Fourier convergence problem asks whether Fourier series of every L log L function converge almost everywhere. The reported proof establishes convergence along the full sequence of partial sums.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Almost-everywhere-Fourier-convergence-in-L-log-L-September-23-2026/paper.pdf",
+    "vibemathed_significance": 52
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Fujita’s freeness conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Fujita’s freeness conjecture predicts that adding n + 1 copies of an ample line bundle to the canonical bundle of an n-dimensional variety gives global generation. The reported proof establishes the sharp bound for smooth complex projective varieties.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Fujitas-freeness-conjecture-September-23-2026/Fujitas-freeness-conjecture-September-23-2026.pdf",
+    "vibemathed_significance": 60
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Depth-three lower bounds beyond 2^O(sqrt n)",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The depth-three circuit problem asks for explicit functions requiring circuits larger than the exponential-square-root barrier. The reported construction gives a polynomial-time language whose depth-three circuit sizes exceed every fixed bound of that form.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Beyond-the-Square-Root-Exponent-for-Depth-Three-Boolean-Circuits-September-23-2026/main.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Kakeya maximal conjecture in R^3",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Kakeya maximal conjecture predicts sharp bounds for averaging functions along thin tubes in all directions. The reported proof establishes the three-dimensional case; higher-dimensional cases remain outside its scope.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Kakeya-maximal-conjecture-in-three-dimensions-September-23-2026/paper.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Six-vertex GFF limit, balanced regime",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The six-vertex scaling problem asks whether fluctuations of the height function approach a Gaussian free field. The reported proof establishes this limit throughout the balanced regime, including its endpoint.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Gaussian-free-field-limit-of-the-balanced-six-vertex-model-with-variance-multiplier-1-over-arcsin-c-over-2-September-23-2026/The-Gaussian-free-field-limit-of-the-balanced-six-vertex-model-with-variance-multiplier-1-over-arcsin-c-over-2-September-23-2026.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Lech’s conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Lech’s multiplicity conjecture predicts that a flat local map cannot decrease the multiplicity of a Noetherian local ring. The reported proof establishes the inequality in every dimension and characteristic.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Lechs-multiplicity-conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Artin K(pi,1) conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The Artin K(π,1) conjecture predicts that the standard Salvetti complex has contractible universal cover. The reported proof establishes the statement for every finite-rank Artin group.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Harmonic-heights-and-the-Artin-K-pi-1-conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 60
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Erdos’s fixed-gap question, real signs",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Erdős’s fixed-gap question asks whether real-sign polynomials must exceed the square-root norm bound by a fixed proportion. The reported nearly flat construction answers no, but conflicts with earlier published claims and remains contested.",
+    "status": "Contested · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Asymptotically-minimal-maxima-of-real-Littlewood-polynomials-September-23-2026/paper.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-23",
+    "title": "2D Anderson localization (Simon’s Problem 2)",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The two-dimensional Anderson localization problem predicts localization at every nonzero disorder strength. The reported proof establishes pure-point spectrum and a complete eigenbasis for independent uniformly distributed potentials on the square lattice.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Pure-Point-Spectrum-for-the-Two-Dimensional-Anderson-Model-at-Every-Positive-Disorder-September-23-2026/paper.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Relativistic Vlasov-Maxwell global regularity",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The relativistic Vlasov–Maxwell problem asks whether smooth admissible plasma data remain regular for all time. The reported proof establishes global classical solutions for the three-dimensional one-species system.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Global-classical-solutions-of-the-three-dimensional-relativistic-Vlasov-Maxwell-system-September-23-2026/paper.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Gromov’s codimension-two width conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Gromov’s width conjecture predicts that positive scalar curvature controls how a manifold collapses onto a space of codimension two. The reported proof establishes dimension-dependent bounds on fiber diameters in dimensions at least four.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Positive-scalar-curvature-and-uniform-codimension-two-width-September-23-2026/paper.pdf",
+    "vibemathed_significance": 58
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Lipman-Zariski conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Lipman–Zariski conjecture predicts that a normal variety with locally free tangent sheaf is smooth. A reported singular complex surface has free tangent sheaf, providing a counterexample.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-singular-normal-affine-surface-with-free-tangent-sheaf-September-23-2026/paper.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Linear List Hadwiger conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The linear list Hadwiger conjecture predicts that list chromatic number is bounded by a universal constant times the largest complete minor order. The reported proof establishes this bound for every finite graph.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-linear-list-coloring-bound-in-terms-of-the-Hadwiger-number-September-23-2026/paper.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Amenability of Thompson’s group F",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The amenability problem for Thompson’s group F asks whether it admits finite subsets with arbitrarily small relative boundary. The reported proof rules out such subsets, establishing nonamenability.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Thompsons-group-F-is-nonamenable-September-23-2026/paper.pdf",
+    "vibemathed_significance": 58
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Shafarevich holomorphic convexity",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Shafarevich’s conjecture predicts holomorphic convexity of universal covers of smooth projective varieties. Reported surface and fourfold constructions have universal covers that fail this property, providing counterexamples.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-surface-counterexample-to-Shafarevich-holomorphic-convexity-September-23-2026/paper.pdf",
+    "vibemathed_significance": 52
+  },
+  {
+    "date": "2026-09-23",
+    "title": "GOE bulk universality, random regular graphs",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Bulk universality predicts that local eigenvalue statistics of random regular graphs match the Gaussian orthogonal ensemble. The reported proof establishes this for every fixed degree at least three, including cubic graphs.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/GOE-bulk-universality-for-fixed-degree-random-regular-graphs-September-23-2026/paper.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Katok entropy rigidity conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Katok’s entropy rigidity conjecture predicts that Liouville measure maximizes geodesic-flow entropy only for locally symmetric negatively curved metrics. The reported proof establishes the equivalence in dimensions at least three.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Entropy-equality-and-local-symmetry-in-negative-curvature-September-23-2026/paper.pdf",
+    "vibemathed_significance": 52
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Degenerate Arnold conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The degenerate Arnold conjecture predicts a fixed-point lower bound from the minimum number of critical points of a smooth function. A reported Hamiltonian map violates this bound, but the claim conflicts with an earlier preprint and remains contested.",
+    "status": "Contested · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-degenerate-counterexample-to-the-critical-number-Arnold-bound-September-23-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Strong hyperkahler SYZ conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The strong hyperkähler SYZ conjecture predicts that a nontrivial nef isotropic line bundle induces a Lagrangian fibration. The reported proof establishes semiampleness and the resulting fibration.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Strong-Hyperkahler-SYZ-Conjecture-September-23-2026/main.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Fontaine-Mazur at p = 2",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Fontaine–Mazur conjecture predicts modularity of suitable two-dimensional Galois representations. The reported proof settles the odd 2-adic case with distinct Hodge–Tate weights, completing this case across all primes.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Fontaine-Mazur-modularity-at-the-prime-2-September-23-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Hindman’s finite sums and products conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Hindman’s finite sums and products conjecture predicts arbitrarily large finite sets whose nonempty subset sums and products share one color in every finite coloring of the positive integers. The reported proof establishes this statement.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Monochromatic-finite-sums-and-products-in-the-positive-integers-September-23-2026/paper.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Yau’s uniformization conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Yau’s uniformization conjecture predicts that a complete noncompact Kähler manifold with positive holomorphic bisectional curvature is biholomorphic to complex Euclidean space. The reported proof establishes this without additional growth or curvature bounds.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Uniformization-of-complete-Kahler-manifolds-with-positive-bisectional-curvature-September-23-2026/paper.pdf",
+    "vibemathed_significance": 58
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Plane is not five-colorable",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The Hadwiger–Nelson problem asks how many colors are needed to avoid monochromatic unit-distance pairs in the plane. The reported proof rules out five colors, raising the lower bound to six while the upper bound remains seven.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Euclidean-plane-is-not-five-colorable-September-23-2026/paper.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Cannon’s conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "Cannon’s conjecture predicts that a hyperbolic group with two-sphere boundary acts geometrically on hyperbolic three-space. The reported proof establishes a proper cocompact action with finite kernel.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-Modulus-Proof-of-Cannons-Conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 62
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Baum-Connes conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The Baum–Connes conjecture relates group topology to the K-theory of its reduced C*-algebra. Reported counterexamples show failures of both surjectivity and rational injectivity of the reduced assembly map.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/An-Irrational-Trace-Counterexample-to-Reduced-Baum-Connes-September-23-2026/paper.pdf",
+    "vibemathed_significance": 60
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Word problem for Artin groups",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Artin-group word problem asks whether equality of words can always be decided algorithmically. The reported proof gives a uniform decision algorithm for every finite-rank Artin group.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Parabolic-intersections-in-Artin-groups-September-23-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-23",
+    "title": "CAT(0) conjecture for Artin groups",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The CAT(0) conjecture for Artin groups predicts geometric actions on nonpositively curved spaces. A reported Artin group on 116 generators admits no proper cocompact action on any proper CAT(0) space.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/An-Artin-group-with-no-geometric-CAT-0-action-September-23-2026/paper.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Zariski cancellation over C, dimension 4",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Zariski cancellation asks whether a variety whose product with a line is affine space must itself be affine space. A reported complex fourfold violates cancellation; the complex three-dimensional case remains open.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/An-explicit-failure-of-complex-affine-space-cancellation-September-23-2026/paper.pdf",
+    "vibemathed_significance": 60
+  },
+  {
+    "date": "2026-09-23",
+    "title": "2-to-1 Games Conjecture (perfect completeness)",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The 2-to-1 Games Conjecture predicts hardness of distinguishing fully satisfiable constraints from instances with arbitrarily small optimum. The reported reduction establishes the perfect-completeness form.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Perfect-completeness-for-2-to-1-games-September-23-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Weak pinned Erdos distance conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The weak pinned Erdős distance conjecture predicts that most points in a large planar set determine nearly linearly many distances. The reported proof establishes this asymptotic statement.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-weak-pinned-planar-distance-theorem-September-23-2026/paper.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Koebe’s circle-domain conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Koebe’s circle-domain conjecture predicts that every planar domain is conformally equivalent to one bounded by circles and points. The reported proof removes all countability and geometric restrictions on complementary components.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Koebes-Circle-Domain-Conjecture-September-23-2026/paper.pdf",
+    "vibemathed_significance": 60
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Schonhage-Strassen n log n conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Schönhage–Strassen conjecture predicts an n log n lower bound for integer multiplication. The reported deterministic multitape algorithm runs asymptotically faster, disproving the bound in that computational model.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Integer-multiplication-below-n-log-n-September-23-2026/paper.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Cartan-Hadamard conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The Cartan–Hadamard conjecture predicts that nonpositive curvature cannot improve on Euclidean isoperimetric bounds. The reported proof establishes the sharp model-space inequality in every dimension, including negative curvature bounds.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Generalized-Cartan-Hadamard-isoperimetry-and-Euclidean-equality-rigidity-September-23-2026/paper.pdf",
+    "vibemathed_significance": 52
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Finitely presented Burnside problem",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The finitely presented Burnside problem asks whether an infinite finitely presented group can have every element of finite order. The reported construction gives such a group, with additional property-(T) and residual-finiteness conclusions.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/An-infinite-finitely-presented-periodic-group-September-23-2026/paper.pdf",
+    "vibemathed_significance": 60
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Hilbert-Smith conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "The Hilbert–Smith conjecture predicts that a locally compact group acting faithfully and continuously on a connected manifold is a Lie group. The reported proof establishes the statement in every dimension.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Hilbert-Smith-conjecture-in-every-finite-dimension-September-23-2026/paper.pdf",
+    "vibemathed_significance": 65
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Strong cosmic censorship near Kerr (L2 connection)",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Strong cosmic censorship predicts that generic gravitational initial data prevent sufficiently regular extensions beyond the maximal development. The reported proof establishes the formulation with locally square-integrable connection near rotating Kerr data; the global conjecture remains open.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Generic-Future-Inextendibility-with-Square-Integrable-Connection-Near-a-Fixed-Kerr-Spacetime-September-23-2026/paper.pdf",
+    "vibemathed_significance": 58
+  },
+  {
+    "date": "2026-09-23",
+    "title": "Kaplansky direct finiteness",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Kaplansky’s direct-finiteness conjecture predicts that a right inverse in a group ring is also a left inverse. Reported finite-field group rings violate this implication, providing counterexamples and further non-sofic groups.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-Counterexample-to-Kaplanskys-Direct-Finiteness-Conjecture-in-Characteristic-Two-September-23-2026/paper.pdf",
+    "vibemathed_significance": 52
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Gwynne-Miller conjecture for FK and spanning-tree maps",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Gwynne–Miller conjecture predicts metric scaling limits of random planar maps described by Liouville quantum gravity. The reported proofs cover critical random-cluster and spanning-tree-decorated spherical maps; other ensembles and boundary variants remain outside their scope.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Metric-measure-limits-of-subcritical-FK-and-spanning-tree-planar-maps-September-24-2026/main.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Global Spherical Shell conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The Global Spherical Shell conjecture predicts a spherical shell in every minimal class VII complex surface with positive second Betti number. The reported proof establishes the statement and the resulting surface classification.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Global-Spherical-Shells-on-Minimal-Surfaces-of-Class-VII-September-24-2026/paper.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Disc embedding conjecture; is F2 good?",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The disc embedding conjecture predicts embedded discs from suitable immersed discs and algebraic intersection conditions in four-manifolds. A reported counterexample shows that the rank-two free group is not good in the Freedman–Quinn sense.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-boundary-only-obstruction-to-four-dimensional-disk-embedding-September-24-2026/paper.pdf",
+    "vibemathed_significance": 60
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Wall’s question on PD groups (dimension 4)",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Wall’s realization question asks whether every suitable Poincaré duality group is the fundamental group of a closed aspherical manifold. A reported four-dimensional group has no such manifold realization, answering negatively.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-PD4-group-without-an-aspherical-manifold-model-September-24-2026/paper.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Lee-Uhlmann anisotropic Calderon problem",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The anisotropic Calderón problem asks whether boundary measurements determine a smooth metric up to a boundary-fixing change of coordinates. The reported proof establishes uniqueness from a single boundary patch in dimensions at least three.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Smooth-Anisotropic-Uniqueness-in-the-Calderon-Problem-from-One-Boundary-Patch-September-24-2026/paper.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Triangular Hilbert transform (Thiele)",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The triangular Hilbert transform problem asks for bounds on a singular integral coupling functions along different coordinate directions. The reported proof establishes the L³ trilinear bound and corresponding maximal and principal-value estimates.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-maximal-triangular-Hilbert-transform-at-the-symmetric-point-September-24-2026/paper.pdf",
+    "vibemathed_significance": 46
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Uniform Sparsest Cut constant-factor hardness",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Uniform Sparsest Cut problem asks for the best approximation of a graph partition’s edge boundary relative to separated pairs. The reported reduction proves NP-hardness of approximation within every fixed constant factor.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Constant-factor-hardness-of-uniform-sparsest-cut-September-24-2026/Constant-factor-hardness-of-uniform-sparsest-cut-September-24-2026.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Tangent-flow uniqueness, first singular time",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The tangent-flow problem asks whether zooming into a mean-curvature singularity always gives the same limiting flow. The reported proof establishes uniqueness at the first singular time for closed embedded surfaces in three-space.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Tangent-flow-uniqueness-2026-09-24/paper.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-24",
+    "title": "No bigeodesics in planar FPP",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The planar first-passage percolation problem asks whether a random metric can have doubly infinite geodesics. The reported proof excludes all such paths for atomless edge-weight laws satisfying a stated moment condition.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/No-bigeodesics-in-planar-first-passage-percolation-September-24-2026/main.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Kaplansky idempotent conjecture (char 0)",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Kaplansky’s idempotent conjecture predicts that a torsion-free group ring has only the idempotents zero and one. The reported proof establishes this over every characteristic-zero coefficient domain.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Bass-trace-conjecture-for-complex-group-rings-September-24-2026/The-Bass-trace-conjecture-for-complex-group-rings-September-24-2026.pdf",
+    "vibemathed_significance": 56
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Selmer converse in corank 0 and 1 at every prime",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Selmer converse asks whether small Selmer corank determines an elliptic curve’s analytic rank. The reported proof establishes equality of Selmer, analytic, and algebraic ranks in coranks zero and one over the rationals, at every prime.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-September-24-2026/main.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Finite lattice representation problem",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The finite lattice representation problem asks whether every finite lattice is the congruence lattice of a finite algebra. The reported results give counterexamples and show that deciding representability is algorithmically impossible.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Finite-Congruence-Lattices-Characterization-and-Undecidability-September-24-2026/paper.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Counting and sampling contingency tables",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The contingency-table problem asks for efficient counting and sampling of integer matrices with prescribed margins. The reported algorithms handle arbitrary margins and entry bounds with polynomial-time randomized approximation.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/An-FPRAS-for-Cell-Bounded-Contingency-Tables-September-24-2026/main.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Polylog randomized k-server",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The randomized k-server problem asks how efficiently movable servers can handle requests without knowing future requests. The reported algorithm achieves a squared-logarithmic competitive ratio on every metric space, matching the known worst-case order.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Squared-logarithmic-randomized-k-server-on-arbitrary-metrics-September-24-2026/Squared-logarithmic-randomized-k-server-on-arbitrary-metrics-September-24-2026.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Mumford-Shah conjecture (planar, interior)",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The planar Mumford–Shah conjecture predicts a precise local structure for discontinuity sets of energy minimizers. The reported proof restricts interior singularities to smooth arcs, arc endpoints, and triple junctions meeting at 120 degrees.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Interior-regularity-of-planar-Mumford-Shah-minimizers-September-24-2026/Interior-regularity-of-planar-Mumford-Shah-minimizers-September-24-2026.pdf",
+    "vibemathed_significance": 52
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Log exponent of r(s,t), s >= 5",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The off-diagonal Ramsey problem asks how large a graph must be to force a fixed clique or a large independent set. The reported bounds determine the logarithmic exponent for clique sizes at least five; constant-factor asymptotics remain open.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Sharp-Logarithmic-Exponents-for-Fixed-Off-Diagonal-Ramsey-Numbers-September-24-2026/paper.pdf",
+    "vibemathed_significance": 44
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Courtade-Kumar conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Courtade–Kumar conjecture predicts that a single input bit maximizes the information a Boolean function retains after binary noise. The reported proof establishes the bound and a stronger inequality for soft channels.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Sharp-binary-information-contraction-on-the-discrete-cube-September-24-2026/main.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Erdos-Gallai cycle decomposition",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Erdős–Gallai conjecture predicts that every n-vertex graph decomposes into linearly many cycles and single edges. The reported proof establishes the bound with a universal constant.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-linear-cycle-and-edge-decomposition-of-every-graph-September-24-2026/main.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Benjamini-Schramm criticality (bond form)",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "The Benjamini–Schramm criticality conjecture predicts no infinite cluster at the percolation threshold. The reported proof settles bond percolation on locally finite quasi-transitive graphs with threshold below one; the general site-percolation form remains open.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/No-percolation-at-criticality-on-quasi-transitive-graphs-September-24-2026/paper.pdf",
+    "vibemathed_significance": 79
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Partition Principle vs Choice",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Partition Principle states that a surjection between sets implies an injection in the reverse direction. The reported consistency result shows that this principle does not imply the Axiom of Choice over ZF.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Partition-Principle-does-not-imply-Choice-September-24-2026/partition-principle-without-choice.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Spin-one Haldane gap",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "Haldane’s conjecture predicts a positive spectral gap for the spin-one Heisenberg chain. The reported proof gives an explicit uniform gap for sufficiently large periodic rings and a corresponding thermodynamic-limit conclusion.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-periodic-spin-one-Haldane-gap-September-24-2026/paper.pdf",
+    "vibemathed_significance": 62
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Generalized Lax conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The generalized Lax conjecture predicts that every hyperbolicity cone is defined by a finite linear matrix inequality. A reported cone violates this representation, but the result conflicts with another public claim and remains contested.",
+    "status": "Contested · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-Nonspectrahedral-Hyperbolicity-Cone-September-24-2026/nonspectrahedral-hyperbolicity-cone.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Entropy-rate dimension / exact overlaps conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The exact-overlaps conjecture relates dimension loss in self-similar measures to coincidences between compositions of their defining maps. The reported entropy-rate formula establishes the predicted dimension on the real line without separation or arithmetic assumptions.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-entropy-rate-dimension-formula-for-self-similar-measures-on-the-line-September-24-2026/main.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Closed geodesics on spheres",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The closed-geodesic problem asks whether a compact Riemannian manifold always has infinitely many geometrically distinct closed geodesics. The reported proof settles spheres and their finite quotients; general higher-dimensional manifolds remain open.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Infinitely-many-closed-geodesic-images-on-every-Riemannian-sphere-September-24-2026/paper.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-24",
+    "title": "BFSS threshold bound state",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The BFSS bound-state conjecture predicts a unique normalizable zero-energy state in supersymmetric matrix quantum mechanics. The reported proof establishes existence and uniqueness for every SU(N) model with N at least two.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-unique-threshold-bound-state-of-the-SU-N-BFSS-model-September-24-2026/paper.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Almost-linear general matching",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The general-graph matching problem asks whether a maximum matching can be found in almost-linear time. The reported randomized algorithm achieves this bound and explicitly constructs a maximum matching.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Almost-Linear-Time-Maximum-Cardinality-Matching-in-Sparse-General-Graphs-September-24-2026/main.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Petty projection conjecture, n >= 4",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Petty’s projection conjecture predicts a sharp lower bound for projection-body volume, with ellipsoids as the equality cases. The reported proof establishes every dimension at least four, complementing the separately proved three-dimensional case.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Pettys-projection-volume-conjecture-in-dimensions-at-least-four-September-24-2026/paper.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Abhyankar-Sathaye conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Abhyankar–Sathaye conjecture predicts that a polynomial defining an affine-space hypersurface is a coordinate. A reported complex four-variable polynomial defines affine three-space but is not a coordinate, giving counterexamples from four variables onward.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/An-explicit-noncoordinate-polynomial-with-affine-three-space-zero-fibre-September-24-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-24",
+    "title": "KL combinatorial invariance",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The Kazhdan–Lusztig combinatorial invariance conjecture predicts that the polynomials depend only on the ordered structure of Bruhat intervals. The reported proof establishes this for arbitrary Coxeter systems.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Combinatorial-Invariance-of-Kazhdan-Lusztig-Polynomials-September-24-2026/paper.pdf",
+    "vibemathed_significance": 52
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Squarefree values of quartics",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The squarefree-values problem asks whether irreducible quartic polynomials without a local obstruction take squarefree values with positive density. The reported proof establishes the expected asymptotic density and related power-free results in degrees up to eight.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Squarefree-values-of-quartics-and-power-free-values-of-polynomials-September-24-2026/manuscript.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Separable Lipschitz isomorphism problem",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The separable Lipschitz isomorphism problem asks whether a bi-Lipschitz equivalence between separable Banach spaces forces a linear isomorphism. Reported spaces are bi-Lipschitz equivalent but not linearly isomorphic, answering negatively.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Lipschitz-Equivalent-Separable-Banach-Spaces-Need-Not-Be-Linearly-Isomorphic-September-24-2026/paper.pdf",
+    "vibemathed_significance": 52
+  },
+  {
+    "date": "2026-09-24",
+    "title": "P3|prec,pj=1|Cmax",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The three-machine scheduling problem asks for an optimal schedule of unit-time jobs with arbitrary precedence constraints. The reported deterministic algorithm solves it in polynomial time, though with an extremely large exponent.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-polynomial-time-algorithm-for-three-machine-unit-job-scheduling-September-24-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Existential Hilbert 16th problem",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "Hilbert’s sixteenth problem asks whether planar polynomial vector fields of a fixed degree have a uniform bound on their limit cycles. The reported proof establishes existence of a finite bound for every degree without an explicit formula.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026.pdf",
+    "vibemathed_significance": 85
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Kuznetsov’s conjecture on cubic fourfolds",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Kuznetsov’s rationality conjecture predicts that a cubic fourfold is rational when its associated category comes from a K3 surface. Reported irrational fourfolds satisfy the categorical condition, providing counterexamples.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Irrational-cubic-fourfolds-with-geometric-K3-categories-September-24-2026/Irrational-cubic-fourfolds-with-geometric-K3-categories-September-24-2026.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-24",
+    "title": "David-Semmes problem, higher codimension",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The David–Semmes problem relates boundedness of Riesz transforms to uniform geometric rectifiability. The reported proof establishes the implication for Ahlfors-regular measures of dimension at least two and codimension at least two.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Riesz-transforms-and-uniform-rectifiability-in-higher-codimension-September-24-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Catalan’s constant is irrational",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Catalan’s constant is the alternating sum of reciprocal odd squares, whose irrationality has long been open. The reported determinant construction proves that the constant is irrational.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Catalans-constant-is-irrational-September-24-2026/paper.pdf",
+    "vibemathed_significance": 60
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Virasoro conjecture for complete intersections",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Virasoro conjecture predicts differential constraints on Gromov–Witten invariants. The reported proof establishes all genera and curve classes for smooth projective complete intersections; the conjecture for arbitrary projective varieties remains open.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Virasoro-Constraints-for-Projective-Complete-Intersections-September-24-2026/article.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Rigidity of the Turing degrees",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The rigidity problem asks whether the partial order of Turing degrees admits a nontrivial automorphism. The reported proof shows that every order automorphism is the identity.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Rigidity-of-the-Turing-degrees-September-24-2026/paper.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Zilber-Pink for curves in A_2",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Zilber–Pink conjecture predicts finiteness of unlikely intersections with special subvarieties. The reported proof settles algebraic curves in the moduli space of abelian surfaces over algebraic numbers; higher-dimensional cases remain open.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Elliptic-Squares-and-Zilber-Pink-for-Curves-in-A2-September-24-2026/paper.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-24",
+    "title": "The ionization conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The ionization conjecture predicts a universal bound on the excess electrons an atom can bind. The reported proof establishes this bound and its molecular analogue, proportional to the number of nuclei.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Uniform-excess-charge-for-Coulomb-molecules-and-the-outer-radius-of-neutral-atoms-September-24-2026/paper.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Abelian Zilber-Pink over number fields",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The abelian Zilber–Pink conjecture predicts finitely many maximal atypical intersections with torsion cosets. The reported proof establishes the statement for subvarieties of abelian varieties over number fields; broader semiabelian and Shimura cases remain outside its scope.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Abelian-Zilber-Pink-Conjecture-September-24-2026/paper.pdf",
+    "vibemathed_significance": 58
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Bass trace conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Bass trace conjecture restricts which conjugacy classes can support traces of projective group-ring modules. The reported proof establishes the complex-group-ring statement and the integral and ℓ¹ variants.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Bass-trace-conjecture-for-complex-group-rings-September-24-2026/The-Bass-trace-conjecture-for-complex-group-rings-September-24-2026.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Barnette’s conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Barnette’s conjecture predicts a Hamiltonian cycle in every cubic bipartite planar three-connected graph. The reported proof establishes the statement.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Paired-states-and-Hamiltonian-cycles-in-cubic-bipartite-planar-graphs-September-24-2026/paper.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-09-24",
+    "title": "3D restriction, positively curved surfaces",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "The restriction conjecture predicts sharp bounds for Fourier extension from curved surfaces. The reported proof covers positively curved surfaces in three-space in a strict exponent range; endpoint and higher-dimensional cases remain open.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Diagonal-Fourier-extension-for-positively-curved-surfaces-in-three-dimensions-September-24-2026/Diagonal-Fourier-extension-for-positively-curved-surfaces-in-three-dimensions-September-24-2026.pdf",
+    "vibemathed_significance": 62
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Near-linear (1+eps) edit distance",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The edit-distance problem asks for near-exact string comparison in almost-linear time. The reported randomized algorithm approximates unit-cost edit distance within any prescribed factor above one in near-linear expected time.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/An-Almost-Linear-Approximation-Scheme-for-Edit-Distance-September-24-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Kervaire conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Kervaire’s conjecture predicts that a one-variable group equation with exponent sum one can be solved in an overgroup. The reported proof establishes the embedding needed for a solution over every group.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Kervaire-Theorem-for-Groups-September-24-2026/The-Kervaire-Theorem-for-Groups-September-24-2026.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Polynomial-sample trace reconstruction",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Trace reconstruction asks how many independently deleted copies are needed to recover an arbitrary binary string. The reported lower bound is superpolynomial for fixed deletion probability, ruling out polynomial-sample worst-case reconstruction.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/quantitative-lower-bounds-for-trace-reconstruction-September-24-2026/paper.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-24",
+    "title": "p-adic section conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The p-adic section conjecture predicts that rational points on a hyperbolic curve correspond exactly to sections of its fundamental-group sequence. The reported proof establishes this over finite extensions of the p-adic numbers; the number-field conjecture remains open.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-p-adic-section-conjecture-September-24-2026/main.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Two-point Chowla conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The two-point Chowla conjecture predicts vanishing correlations between Liouville-function values at distinct linear forms. The reported proof establishes the ordinary unweighted average with a power-of-logarithm saving.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/final.pdf",
+    "vibemathed_significance": 58
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Zariski’s multiplicity conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Zariski’s multiplicity conjecture predicts that the topological type of a complex hypersurface singularity determines its multiplicity. Reported topologically equivalent singularities have different multiplicities, giving counterexamples.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Ambiently-homeomorphic-isolated-hypersurfaces-of-multiplicities-two-and-three-September-24-2026/paper.pdf",
+    "vibemathed_significance": 52
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Quillen’s conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Quillen’s conjecture predicts nontrivial topology in the poset of elementary abelian p-subgroups when a finite group has no nontrivial normal p-subgroup. The reported proof establishes the stronger rational-homology statement.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Rational-homology-and-Quillens-conjecture-September-24-2026/paper.pdf",
+    "vibemathed_significance": 52
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Grothendieck homotopy hypothesis",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Grothendieck’s homotopy hypothesis predicts that weak higher groupoids model all homotopy types. The reported proof establishes the comparison with spaces for Grothendieck coherators through Henry’s pushout conjecture.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Grothendieck-homotopy-hypothesis-via-elementary-expansions-September-24-2026/paper.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Heisenberg ferromagnet ordering",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The quantum Heisenberg ferromagnet problem asks whether spontaneous magnetization occurs at low temperature. The reported proof establishes an ordered state for every positive half-integer spin in dimensions at least three.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Spontaneous-magnetization-in-the-quantum-Heisenberg-ferromagnet-September-24-2026/paper.pdf",
+    "vibemathed_significance": 58
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Cubic border determinantal lower bound for the permanent",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The permanent’s determinantal complexity measures how large a linear matrix is needed to express or approximate it as a determinant. The reported lower bound is cubic in matrix order; superpolynomial bounds and VP versus VNP remain open.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-cubic-lower-bound-for-border-determinantal-complexity-of-the-permanent-September-24-2026/A-cubic-lower-bound-for-border-determinantal-complexity-of-the-permanent-September-24-2026.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Section conjecture for X0(N), X1(N)",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The section conjecture predicts that rational points account for sections of a curve’s fundamental-group sequence. The reported proof covers modular curves X₀(N) and X₁(N) of genus at least two over the rationals; arbitrary number-field curves remain open.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-p-adic-section-conjecture-September-24-2026/main.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Bin packing within OPT + constant",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The additive bin-packing problem asks for a polynomial-time algorithm using only a constant number of bins beyond optimum. The reported hardness result shows that such an algorithm exists if and only if P = NP.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Additive-hardness-and-unbounded-configuration-gaps-in-bin-packing-September-24-2026/Additive-hardness-and-unbounded-configuration-gaps-in-bin-packing-September-24-2026.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Kakeya set conjecture in R^4",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The Kakeya set conjecture predicts full dimension for sets containing a unit segment in every direction. The reported proof establishes Hausdorff dimension four in four-space; dimensions five and above remain open.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Every-four-dimensional-Kakeya-set-has-full-Hausdorff-dimension-September-24-2026/paper.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Nonexpansive fixed points in reflexive spaces",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The reflexive fixed-point problem asks whether every nonexpansive self-map of a closed bounded convex subset of a reflexive Banach space has a fixed point. The reported proof establishes the statement without additional geometric assumptions.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Fixed-Points-of-Nonexpansive-Maps-in-Reflexive-Banach-Spaces-September-24-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Hilbert’s tenth problem over Q",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "Hilbert’s tenth problem over the rationals asks for an algorithm deciding rational solvability of polynomial equations. The reported reduction proves undecidability, even for equations of total degree at most four.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Hilberts-tenth-problem-over-the-rational-numbers-September-24-2026/main.pdf",
+    "vibemathed_significance": 70
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Power saving for square-difference-free sets",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The square-difference-free problem asks how large a subset of an integer interval can be without two elements differing by a square. The reported upper bound gives a fixed power saving over the interval length.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-power-saving-for-square-difference-free-sets-September-24-2026/paper.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Brennan’s conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Brennan’s conjecture predicts an integrability range for derivatives of conformal maps onto the disk. The reported proof establishes every exponent strictly between 4/3 and 4.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Brennans-conjecture-and-sharp-inverse-square-integral-means-September-24-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-24",
+    "title": "QI recognition of polycyclic groups",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The quasi-isometry recognition problem asks whether a group geometrically resembling a virtually polycyclic group must itself be virtually polycyclic. The reported proof establishes this invariance for finitely generated groups.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/quasi-isometric-recognition-of-virtually-polycyclic-groups-September-24-2026/paper.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-09-24",
+    "title": "mu-constant problem, surface case",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The μ-constant problem asks whether constant Milnor number forces topological triviality in a family of isolated hypersurface singularities. The reported proof settles the remaining complex-surface case.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Topological-triviality-of-mu-constant-families-of-surface-singularities-September-24-2026/main.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Local isometric immersion of smooth surfaces in R3",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The local immersion problem asks whether every smooth surface metric can be realized locally in three-dimensional Euclidean space. A reported smooth metric admits no local smooth isometric immersion near one point, providing a counterexample.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-Smooth-Metric-with-No-Local-Isometric-Immersion-into-Three-Space-September-24-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Bochner-Riesz conjecture in R^3",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "The Bochner–Riesz conjecture predicts sharp bounds for smoothed Fourier cutoff operators. The reported proof establishes the strict-order range in three dimensions; endpoint orders and higher dimensions remain open.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Bochner-Riesz-Multipliers-in-Three-Dimensions-September-24-2026/Bochner-Riesz-Multipliers-in-Three-Dimensions-September-24-2026.pdf",
+    "vibemathed_significance": 62
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Bloch’s conjecture for surfaces",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Bloch’s conjecture predicts that zero-cycles on a complex surface with geometric genus zero are controlled by its Albanese variety. The reported proof establishes the statement, including integral coefficients in the irregularity-zero case.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Blochs-Conjecture-for-Surfaces-with-pg-equals-q-equals-0-September-24-2026/paper.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Near-boundary Birkhoff conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Birkhoff’s conjecture predicts that integrable planar billiards are ellipses. The reported proof establishes rigidity under an invariant foliation near the boundary; it covers this specified form of integrability.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Continuous-Phase-Foliations-Create-Analytic-Caustic-Collars-September-24-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-24",
+    "title": "2D area law for gapped ground states",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The two-dimensional area-law problem asks whether a spectral gap bounds ground-state entanglement by boundary size. The reported proof establishes the bound for finite-range lattice Hamiltonians with a unique uniformly gapped ground state.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-two-dimensional-area-law-from-a-global-spectral-gap-September-24-2026/paper.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-09-24",
+    "title": "BSD formula in Selmer corank at most one",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "The Birch–Swinnerton-Dyer conjecture relates an elliptic curve’s leading L-function value to arithmetic invariants. The reported proof establishes the full formula over the rationals when a Selmer group has corank zero or one; higher-rank cases remain open.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-3-2026/exact-bsd-low-selmer-corank.pdf",
+    "vibemathed_significance": 78
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Donovan’s conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Donovan’s conjecture predicts finitely many equivalence classes of finite-group blocks when their defect groups are bounded. The reported proof establishes finiteness over algebraically closed fields and the corresponding integral setting.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Donovans-Conjecture-over-Algebraic-Closures-of-Prime-Fields-September-24-2026/main.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Benjamini-Schramm pc < pu conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "The Benjamini–Schramm nonuniqueness conjecture predicts an interval with infinitely many infinite percolation clusters on nonamenable graphs. The reported proof establishes the bond-percolation form for locally finite quasi-transitive graphs; the site form remains outside its scope.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Nonuniqueness-of-percolation-on-nonamenable-quasi-transitive-graphs-September-24-2026/paper.pdf",
+    "vibemathed_significance": 66
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Ford-Konyagin-Luca conjecture (PD law for p-1)",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Ford–Konyagin–Luca conjecture predicts a Poisson–Dirichlet law for the normalized logarithms of prime factors of p − 1. The reported proof establishes this distribution unconditionally as p ranges over primes.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Poisson-Dirichlet-Law-for-Prime-Predecessors-September-24-2026/paper.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Mutually unbiased bases in dimension six",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The mutually unbiased bases problem asks how many pairwise unbiased orthonormal bases exist in complex dimension six. The reported computer-assisted proof rules out four bases, establishing that the maximum is three.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Parity not in QAC0",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The QAC⁰ parity problem asks whether constant-depth quantum circuits with unbounded-arity Toffoli gates can compute parity efficiently. The reported lower bound rules out polynomial-size circuits with any fixed worst-case advantage over random guessing.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Product-projection-localization-and-the-QAC0-parity-lower-bound-September-24-2026/paper.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Single-fold Diophantine conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The single-fold Diophantine conjecture predicts polynomial representations of computably enumerable sets with exactly one witness for each member. The reported proof establishes these representations and undecidability even under an at-most-one-solution promise.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Single-fold-Diophantine-representations-September-24-2026/paper.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Metric k-median threshold",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The metric k-median problem asks for the optimal approximation ratio when choosing k facilities in an arbitrary metric. The reported deterministic algorithm achieves 1 + 2/e plus any fixed positive error, reaching the conjectured threshold.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Approximation-Threshold-for-Metric-k-Median-September-24-2026/main.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Hot spots, smooth simply connected planar",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The hot-spots conjecture predicts that extrema of the first nonconstant Neumann eigenfunction occur on the boundary. The reported proof settles smooth simply connected planar domains; nonsmooth domains and higher dimensions remain outside its scope.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Strict-hot-spots-and-absence-of-interior-critical-points-on-smooth-simply-connected-planar-domains-September-24-2026/main.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Local smoothing in three dimensions",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "The local smoothing conjecture predicts improved space-time regularity for wave propagation. The reported proof establishes the strict exponent range in three spatial dimensions; endpoint estimates and higher dimensions remain open.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Critical-local-smoothing-for-the-three-dimensional-wave-equation-September-24-2026/paper.pdf",
+    "vibemathed_significance": 63
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Log abundance conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "The log abundance conjecture predicts that a nef log canonical divisor becomes globally generated after taking a multiple. The release claims a characteristic-zero proof in every dimension, but inconsistent descriptions of its assumptions leave the result contested.",
+    "status": "Contested · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Log-abundance-in-characteristic-zero-September-24-2026/paper.pdf",
+    "vibemathed_significance": 75
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Irrationality exponent of pi",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The irrationality exponent of π measures how accurately rationals can approximate it infinitely often. The reported proof establishes the optimal exponent two and deduces convergence of the Flint Hills series.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/paper.pdf",
+    "vibemathed_significance": 60
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Binary corrected Elliott conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The corrected Elliott conjecture predicts vanishing correlations of multiplicative functions when one satisfies a strong nonpretentiousness condition. The reported proof establishes the two-function unweighted average, including distinct affine forms.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/final.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-09-24",
+    "title": "One-phase Bernoulli critical dimension",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The one-phase Bernoulli problem asks for the first dimension admitting a singular minimizing cone. The reported proof shows that all minimizing cones are flat through dimension six and that a nonflat cone exists in dimension seven.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Minimal model existence for lc pairs",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "The minimal model conjecture predicts simplified birational models for algebraic varieties and pairs. The reported proof gives minimal models or Mori fiber spaces for generalized log canonical rational pairs in characteristic zero; abundance is a separate claim.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Minimal-models-and-Mori-fibre-spaces-for-generalized-log-canonical-Q-pairs-September-24-2026/paper.pdf",
+    "vibemathed_significance": 68
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Shelah’s eventual categoricity conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Shelah’s eventual categoricity conjecture predicts that uniqueness of a sufficiently large model forces uniqueness at all larger cardinalities. The reported proof establishes a uniform eventual threshold for abstract elementary classes.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Eventual-Categoricity-for-Abstract-Elementary-Classes-September-24-2026/paper.pdf",
+    "vibemathed_significance": 46
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Lane-Emden conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Lane–Emden conjecture predicts nonexistence of positive entire solutions below a critical exponent threshold. The reported proof establishes the statement and a weighted Hénon–Lane–Emden extension.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Subcritical-Henon-Lane-Emden-Conjecture-September-24-2026/paper.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-24",
+    "title": "Scalar-curvature extension, dimension 4",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The scalar-curvature extension problem asks whether bounded scalar curvature prevents finite-time Ricci-flow singularities. The reported proof establishes smooth continuation on closed four-manifolds; the result is specific to dimension four.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Bounded-scalar-curvature-and-smooth-extension-of-four-dimensional-Ricci-flow-September-24-2026/paper.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-25",
+    "title": "The n log n lower bound for the DFT",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The discrete Fourier transform lower-bound problem asks whether exact linear circuits always require order n log n operations. The reported constructions beat this bound with unrestricted coefficients; bounded-coefficient and numerical-stability questions remain outside their scope.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Finite-tensor-savings-and-exact-Fourier-circuits-September-25-2026/main.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-25",
+    "title": "Gersten’s one-relator conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Gersten’s conjecture predicts that a one-relator group containing no Baumslag–Solitar subgroup is hyperbolic. The reported proof establishes this criterion for finitely generated one-relator groups.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Baumslag-Solitar-free-one-relator-groups-are-hyperbolic-September-25-2026/paper.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-25",
+    "title": "Random k-SAT threshold existence",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The random k-SAT threshold problem asks whether satisfiability changes at a fixed limiting clause density. The reported proof establishes a threshold for every fixed k at least three without determining its value for small k.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-Limiting-Satisfiability-Threshold-for-Every-Fixed-Clause-Size-September-25-2026/article.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-25",
+    "title": "Hyperbolic groups and CAT(0) actions",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The hyperbolic CAT(0) problem asks whether every hyperbolic group admits a geometric action on a nonpositively curved space. A reported group with a finite two-dimensional classifying space admits no such CAT(0) action.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-hyperbolic-group-with-no-geometric-CAT0-action-September-25-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-25",
+    "title": "Hyperbolic one-relator groups special",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The one-relator virtual specialness problem asks whether every hyperbolic one-relator group has a finite-index compact special subgroup. The reported proof establishes this and a related result for hyperbolic free-group mapping tori.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Virtual-compact-specialness-of-hyperbolic-one-relator-groups-September-25-2026/paper.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-25",
+    "title": "Gotsman-Linial conjecture (asymptotic)",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The asymptotic Gotsman–Linial conjecture predicts a degree-times-square-root bound on the total influence of polynomial threshold functions. The reported proof establishes this order uniformly in degree and removes the preceding logarithmic loss.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Average-Sensitivity-of-Polynomial-Threshold-Functions-September-25-2026/main.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-25",
+    "title": "Patterson’s cubic Gauss sum conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Patterson’s conjecture predicts a specific bias in averages of cubic Gauss sums over primes. The reported proof establishes the predicted asymptotic unconditionally, with cancellation in fixed nonzero angular modes.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/An-unconditional-first-moment-for-cubic-Gauss-sums-September-25-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-25",
+    "title": "Curtis’s conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Curtis’s conjecture predicts that only Hopf- and Kervaire-invariant-one classes contribute positive-degree stable spherical homology classes. The reported proof establishes this restriction without asserting existence of additional Kervaire classes.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Stable-Hurewicz-Image-of-the-Sphere-at-Two-September-25-2026/paper.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-09-25",
+    "title": "Smooth realization problem",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The smooth realization problem asks whether finite entropy suffices to model a measure-preserving system by a smooth diffeomorphism. A reported zero-entropy system admits no compact smooth model preserving a positive smooth density.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-finite-entropy-system-without-a-smooth-positive-volume-model-September-25-2026/paper.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-25",
+    "title": "Mean-payoff games in quasipolynomial time",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The mean-payoff game problem asks how efficiently optimal long-run rewards can be decided in finite two-player games. The reported deterministic algorithm runs in quasipolynomial time and computes exact values and positional strategies; polynomial time remains open.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Deterministic-quasipolynomial-time-mean-payoff-games-September-25-2026/paper.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-25",
+    "title": "Halving lines below n^(4/3)",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The halving-line problem asks how many lines can split a planar point set into equal halves. The reported bound breaks the n^(4/3) barrier by a fixed power; the exact growth rate remains open.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-power-saving-for-planar-halving-lines-September-25-2026/main.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-09-25",
+    "title": "Sakoda-Sipser problem",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Sakoda–Sipser problem asks whether nondeterministic finite automata can be simulated by two-way deterministic automata with polynomial state growth. Reported automata require exponentially many deterministic states, ruling out such a simulation.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/An-exponential-two-way-deterministic-state-lower-bound-for-one-way-liveness-September-25-2026/main.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-25",
+    "title": "AEKS independence conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Ajtai–Erdős–Komlós–Szemerédi conjecture predicts large independent sets in graphs excluding a fixed clique. The reported bound achieves order n log d / d in average degree d, removing the previous iterated-logarithm loss.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-Logarithmic-Independence-Bound-for-Clique-Free-Graphs-September-25-2026/paper.pdf",
+    "vibemathed_significance": 46
+  },
+  {
+    "date": "2026-09-25",
+    "title": "Heilbronn triangle power lower bound",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Heilbronn triangle problem asks how large the smallest triangle can be among n points in a unit region. The reported construction improves the n⁻² scale by a fixed power; a substantial gap to the upper bound remains.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-power-improvement-in-the-Heilbronn-triangle-lower-bound-September-25-2026/main.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-25",
+    "title": "Irrational triangle billiards are ergodic",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The irrational-triangle billiard problem asks whether billiard trajectories are ergodic whenever an angle is irrational relative to π. The reported proof establishes ergodicity for every such triangle.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Ergodicity-of-triangular-billiards-with-an-irrational-angle-September-25-2026/Ergodicity-of-triangular-billiards-with-an-irrational-angle-September-25-2026.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-09-25",
+    "title": "Singer conjecture in dimension four",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Singer’s conjecture predicts that the L² Betti numbers of a closed aspherical manifold vanish outside the middle dimension. The reported proof establishes the four-dimensional case and a Poincaré-complex extension; other dimensions remain outside its scope.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Singer-conjecture-in-dimension-four-September-25-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-25",
+    "title": "Stein’s Lipschitz vector field conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Stein’s vector-field conjecture asks for L² boundedness of Hilbert transforms along Lipschitz directions in the plane. The reported proof establishes uniform local truncation bounds and the principal-value operator.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-uniform-Hilbert-transform-estimate-for-Lipschitz-directions-September-25-2026/main.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-09-25",
+    "title": "Shub’s entropy conjecture (C1 maps)",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Shub’s entropy conjecture predicts that topological entropy bounds the logarithm of the induced homology growth. A reported C¹ map has zero entropy but nontrivial exponential homology growth, disproving this regularity-level statement.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-C1-Counterexample-to-the-Entropy-Conjecture-September-25-2026/article.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-09-26",
+    "title": "De Giorgi’s conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "De Giorgi’s conjecture predicts that monotone entire solutions of the Allen–Cahn equation are planar through dimension eight. The reported proof settles the remaining eight-dimensional case without extra growth assumptions.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/De-Giorgis-conjecture-in-dimension-eight-September-26-2026/article.pdf",
+    "vibemathed_significance": 58
+  },
+  {
+    "date": "2026-09-26",
+    "title": "Honeycomb SAW 3/4 exponent (diameter)",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The self-avoiding-walk exponent problem predicts diameter growth of order n^(3/4) on the honeycomb lattice. The reported proof establishes this exponent up to subpolynomial slack; convergence to SLE₈⁄₃ remains open.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Mass-and-covering-exponents-for-fixed-length-honeycomb-walks-September-26-2026/main.pdf",
+    "vibemathed_significance": 58
+  },
+  {
+    "date": "2026-09-26",
+    "title": "Iitaka subadditivity conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "Iitaka’s subadditivity conjecture predicts that the Kodaira dimension of a fibration is at least the sum of those of its base and general fiber. The reported proof establishes a logarithmic extension in Fujiki class C.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Orbifold-and-logarithmic-Iitaka-subadditivity-September-26-2026/paper.pdf",
+    "vibemathed_significance": 62
+  },
+  {
+    "date": "2026-09-26",
+    "title": "Gaussian moat problem",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Gaussian moat problem asks whether one can walk indefinitely through Gaussian primes using bounded steps. The reported proof gives a uniform finite bound on each bounded-step component, ruling out such a walk.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Bounded-Step-Walks-on-Gaussian-Primes-September-26-2026/paper.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-26",
+    "title": "Iitaka-Viehweg variation inequality",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Iitaka–Viehweg conjecture strengthens Kodaira-dimension subadditivity by incorporating variation of the fibers. The reported proof establishes the logarithmic inequality for projective families over smooth quasi-projective bases of nonnegative logarithmic Kodaira dimension.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Logarithmic-Kodaira-dimension-and-whole-fiber-variation-September-26-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-27",
+    "title": "Spacetime Penrose inequality",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "The spacetime Penrose inequality predicts a lower bound on gravitational mass in terms of trapped-boundary area. The reported proof establishes the sharp bound for asymptotically flat initial-data exteriors under the stated energy and decay assumptions.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-spacetime-Penrose-inequality-and-enclosing-area-September-27-2026/paper.pdf",
+    "vibemathed_significance": 64
+  },
+  {
+    "date": "2026-09-27",
+    "title": "Chromatic splitting conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The chromatic splitting conjecture predicts particular splittings among localized sphere spectra. Reported homotopy classes obstruct the proposed retractions at specified primes and heights, disproving weak and strong forms.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Counterexamples-to-weak-chromatic-splitting-sphere-kernels-and-descent-exponents-September-27-2026/paper.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-09-27",
+    "title": "Hyperinvariant subspace problem",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The hyperinvariant subspace problem asks whether every nonscalar Hilbert-space operator has a closed subspace invariant under all commuting operators. A reported quasinilpotent operator has none; the ordinary invariant-subspace problem remains open.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Backward-intertwiners-and-a-transitive-commutant-September-27-2026/paper.pdf",
+    "vibemathed_significance": 52
+  },
+  {
+    "date": "2026-09-27",
+    "title": "Transitive algebra problem",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The transitive algebra problem asks whether an operator algebra with no nontrivial common invariant subspace must be strongly dense. A reported proper strongly closed transitive algebra on separable Hilbert space gives a counterexample.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Backward-intertwiners-and-a-transitive-commutant-September-27-2026/paper.pdf",
+    "vibemathed_significance": 46
+  },
+  {
+    "date": "2026-09-30",
+    "title": "Vinogradov least nonresidue conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Vinogradov’s least-nonresidue conjecture predicts a subpower bound on the least quadratic nonresidue modulo a prime. The reported proof gives a stronger polylogarithmic bound unconditionally.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-09-30",
+    "title": "Landau-Siegel zeros",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "The Landau–Siegel zero problem asks whether real Dirichlet L-functions can have exceptional zeros extremely close to one. The reported uniform zero-free bound excludes such zeros at the inverse-logarithmic scale.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Uniform-exclusion-of-Landau-Siegel-zeros-October-1-2026/paper.pdf",
+    "vibemathed_significance": 72
+  },
+  {
+    "date": "2026-09-30",
+    "title": "Quasi-Riemann hypothesis",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "The quasi-Riemann hypothesis asks for a fixed zero-free strip to the left of one. The reported proof excludes zeta and Dirichlet L-function zeros with real part greater than 7/8; the Riemann hypothesis remains open.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf",
+    "vibemathed_significance": 85
+  },
+  {
+    "date": "2026-10-02",
+    "title": "Matrix multiplication exponent at most 9/4",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The matrix-multiplication exponent measures the asymptotic arithmetic cost of multiplying square matrices. The reported algorithm lowers the complex-field upper bound to 9/4; the target exponent two remains open.",
+    "status": "Lean Checked · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026/paper.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-10-03",
+    "title": "Non-Pisot singular Bernoulli convolutions",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Bernoulli convolution problem asks whether singularity can occur beyond the classical reciprocal-Pisot examples. Reported reciprocal Salem parameters and another explicit non-Pisot parameter yield singular measures.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026/paper.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-10-04",
+    "title": "Infinity-harmonic C1 regularity",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The infinity-harmonic regularity problem asks whether solutions have continuous first derivatives in higher dimensions. The reported proof gives locally Hölder-continuous gradients in every dimension at least three.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Uniform-Interior-C1alpha-Estimates-for-Infinity-Harmonic-Functions-October-4-2026/interior-c1-infinity-harmonic.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-10-04",
+    "title": "Borel conjecture in dimension four",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The Borel conjecture predicts topological rigidity of closed aspherical manifolds. Reported homotopy-equivalent aspherical four-manifolds with the same hyperbolic fundamental group are not homeomorphic, providing counterexamples.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Nonhomeomorphic-closed-aspherical-four-manifolds-with-the-same-homotopy-type-October-4-2026/paper.pdf",
+    "vibemathed_significance": 60
+  },
+  {
+    "date": "2026-10-04",
+    "title": "KLS conjecture",
+    "ai": "ChatGPT (version not stated) + Pierre Bizeul + Boaz Klartag + Joseph Lehec",
+    "tier": "major",
+    "summary": "The Kannan–Lovász–Simonovits conjecture predicts dimension-independent Poincaré inequalities for isotropic log-concave measures. The reported proof establishes a universal constant for the full class.",
+    "status": "Unreviewed · Preprint",
+    "source": "https://arxiv.org/abs/2610.05474",
+    "vibemathed_significance": 60
+  },
+  {
+    "date": "2026-10-04",
+    "title": "Deterministic factorization over F_p",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The finite-field factorization problem asks for unconditional deterministic polynomial-time factorization over prime fields. The reported algorithm factors arbitrary dense polynomials without randomness or a generalized Riemann hypothesis assumption.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Deterministic-Polynomial-Factorization-over-Prime-Fields-October-4-2026/Deterministic-Polynomial-Factorization-over-Prime-Fields.pdf",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-10-04",
+    "title": "Modularity over imaginary quadratic fields",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The modularity problem asks whether every elliptic curve over an imaginary quadratic field corresponds to an automorphic representation. The reported proof establishes this for every such field and curve.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Modularity-of-elliptic-curves-over-imaginary-quadratic-fields-October-4-2026/paper.pdf",
+    "vibemathed_significance": 58
+  },
+  {
+    "date": "2026-10-04",
+    "title": "O(3) sigma model continuum limit with mass gap",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "The O(3) sigma-model problem asks for a rigorous interacting continuum limit with positive mass gap. The reported construction yields a non-Gaussian relativistic quantum field theory in one space and one time dimension.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-canonical-massive-continuum-limit-of-the-two-dimensional-O3-model-October-4-2026/massive-continuum-o3.pdf",
+    "vibemathed_significance": 62
+  },
+  {
+    "date": "2026-10-04",
+    "title": "Artin’s conjecture: infinitude for every base",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "landmark",
+    "summary": "Artin’s primitive-root conjecture predicts infinitely many primes for which each admissible integer generates the multiplicative group. The reported proof establishes infinitude for every base other than −1 and squares; the predicted density remains open.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Primitive-roots-for-every-admissible-integer-base-October-4-2026/primitive-roots-all-integer-bases.pdf",
+    "vibemathed_significance": 63
+  },
+  {
+    "date": "2026-10-04",
+    "title": "Pointwise multiple ergodic averages (mixing)",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The pointwise multiple-ergodic-average problem asks for almost-everywhere convergence along several arithmetic iterates. The reported proof covers invertible mixing systems and every finite number of factors; the general non-mixing problem remains open.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Pointwise-Multiple-Ergodic-Averages-for-Mixing-Transformations-October-4-2026/multiple-ergodic-averages.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-10-04",
+    "title": "Subset Sum below 2^(n/2)",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Subset Sum problem asks whether a subset of given integers sums to a target. The reported randomized algorithm runs in O(2^(0.49n)) time for polynomial-bit inputs, breaking the meet-in-the-middle exponent.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Subset-Sum-in-Time-2-power-0-49n-October-4-2026/subset-sum.pdf",
+    "vibemathed_significance": 46
+  },
+  {
+    "date": "2026-10-05",
+    "title": "Codimension-one singular set bound for varifolds",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The varifold singular-set problem asks how large the nonsmooth part of a stationary integral varifold can be. The reported proof gives the sharp Hausdorff-dimension bound of at most one below its dimension, without stability or minimizing assumptions.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-Codimension-One-Bound-for-the-Singular-Set-of-a-Stationary-Integral-Varifold-October-5-2026/varifold-singular-dimension.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-10-05",
+    "title": "Stochastic games in quasipolynomial time",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The simple stochastic game problem asks how efficiently a winning-probability threshold can be decided. The reported deterministic algorithm gives quasipolynomial time, also covering stochastic mean-payoff threshold sets; polynomial time remains open.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Turn-Based-Stochastic-Mean-Payoff-Games-in-Deterministic-Quasipolynomial-Time-October-5-2026/stochastic-mean-payoff-games.pdf",
+    "vibemathed_significance": 44
+  },
+  {
+    "date": "2026-10-05",
+    "title": "Trilinear Hilbert transform, L3 case",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The trilinear Hilbert transform problem asks for boundedness of a singular integral combining three shifted functions. The reported proof establishes the L³ × L³ × L³ to L¹ case; broader exponent and maximal estimates remain outside its scope.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/An-L3-bound-for-the-trilinear-Hilbert-transform-October-5-2026/paper.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-10-05",
+    "title": "Howie’s conjecture on nonsingular systems",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Howie’s conjecture predicts that a nonsingular finite system of group equations has a simultaneous solution in an overgroup. The reported proof establishes the required embedding whenever the exponent-sum matrix has full row rank.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Nonsingular-systems-of-equations-over-arbitrary-groups-October-5-2026/nonsingular-systems-over-arbitrary-groups.pdf",
+    "vibemathed_significance": 45
+  },
+  {
+    "date": "2026-10-05",
+    "title": "Simplex isotropic constant conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The simplex isotropic-constant conjecture predicts that simplices maximize the isotropic constant among convex bodies. The reported proof establishes the sharp bound and characterizes equality.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-sharp-entropy-bound-and-the-simplex-inequality-for-isotropic-constants-October-5-2026/isotropic-simplex.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-10-05",
+    "title": "Fixed price problem",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "Gaboriau’s fixed-price problem asks whether all free probability-preserving actions of a group have the same cost. A reported finitely generated group has two such actions with different costs, giving a counterexample.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-group-without-fixed-price-October-5-2026/unequal-costs-rank-100-amalgam.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-10-05",
+    "title": "XY critical decay with log correction",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The XY critical-decay prediction gives a quarter-power correlation law with a logarithmic correction at the transition. The reported proof establishes the factor (log r)^(1/8) for axial correlations in the square-lattice model.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-critical-logarithmic-correction-for-the-planar-XY-model-October-5-2026/paper.pdf",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-10-05",
+    "title": "XY correlation length essential singularity",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The XY transition predicts an essential singularity in the correlation length as the critical temperature is approached. The reported proof establishes the inverse-square-root exponential divergence for the square-lattice cosine model.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Essential-Singularity-of-the-Correlation-Length-in-the-Planar-XY-Model-October-5-2026/paper.pdf",
+    "vibemathed_significance": 48
+  },
+  {
+    "date": "2026-10-05",
+    "title": "Anti-de Sitter Penrose inequality",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The anti-de Sitter Penrose inequality predicts a sharp mass bound from minimal enclosing horizon area in asymptotically hyperbolic initial data. The reported proof establishes the three-dimensional inequality with spherical conformal infinity under the dominant energy condition.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-nonmaximal-anti-de-Sitter-Penrose-Inequality-and-original-data-rigidity-October-5-2026/paper.pdf",
+    "vibemathed_significance": 40
+  },
+  {
+    "date": "2026-10-05",
+    "title": "3SUM hypothesis",
+    "ai": "Claude (internal Anthropic research model, unnamed) + Josh Alman + Virginia Vassilevska Williams",
+    "tier": "major",
+    "summary": "The 3SUM hypothesis predicts that finding three numbers summing to zero requires essentially quadratic time. The reported algorithms achieve fixed exponent savings for polynomially bounded integers and real inputs, disproving the hypothesis in the stated models.",
+    "status": "Lean Checked · Preprint",
+    "source": "https://arxiv.org/abs/2610.06783",
+    "vibemathed_significance": 50
+  },
+  {
+    "date": "2026-10-05",
+    "title": "Alon-Krivelevich-Sudakov coloring conjecture",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "The Alon–Krivelevich–Sudakov conjecture predicts a logarithmic improvement in coloring graphs excluding a fixed subgraph. The reported proof establishes the maximum-degree-over-logarithm bound, including list and correspondence coloring.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Correspondence-Coloring-Graphs-with-a-Forbidden-Clique-October-5-2026/correspondence-coloring-forbidden-clique.pdf",
+    "vibemathed_significance": 42
+  },
+  {
+    "date": "2026-10-05",
+    "title": "BEC for the dilute hard-sphere gas",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "major",
+    "summary": "The Bose–Einstein condensation problem asks for macroscopic occupation of a single state in an interacting gas. The reported proofs establish condensation for a sufficiently dilute hard-sphere gas at zero and some positive temperatures; the transition temperature remains undetermined.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Bose-Einstein-condensation-at-positive-temperature-in-the-dilute-hard-sphere-gas-October-5-2026/positive-temperature-hard-spheres.pdf",
+    "vibemathed_significance": 58
+  },
+  {
+    "date": "2026-10-05",
+    "title": "APSP hypothesis",
+    "ai": "Claude (internal Anthropic research model, unnamed) + Josh Alman + Virginia Vassilevska Williams",
+    "tier": "major",
+    "summary": "The APSP hypothesis predicts that all-pairs shortest paths requires essentially cubic time. The reported algorithms achieve fixed subcubic exponents for polynomially bounded integer weights and real weights, also refuting the Exact Triangle hypothesis.",
+    "status": "Lean Checked · Preprint",
+    "source": "https://arxiv.org/abs/2610.06783",
+    "vibemathed_significance": 55
+  },
+  {
+    "date": "2026-10-06",
+    "title": "Wall’s D(2) problem",
+    "ai": "Unreleased internal OpenAI model",
+    "tier": "notable",
+    "summary": "Wall’s D(2) problem asks whether a finite complex satisfying specified two-dimensional homological conditions has a finite two-dimensional model. A reported counterexample requires three dimensions; the finite-fundamental-group case remains open.",
+    "status": "Unreviewed · Announcement",
+    "source": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-Counterexample-to-Walls-D2-Problem-October-6-2026/wall-d2-counterexample.pdf",
+    "vibemathed_significance": 46
   }
 ]
