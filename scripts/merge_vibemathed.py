@@ -227,9 +227,11 @@ CURATED_EXISTING = {
 def tier_for(significance):
     if significance < 50:
         return "notable"
-    if significance <= 60:
+    if significance < 60:
         return "major"
-    return "landmark"
+    if significance < 80:
+        return "landmark"
+    return "highest"
 
 
 def source_display_title(problem):
@@ -268,6 +270,7 @@ def to_achievement(problem):
         "status": display_status(problem),
         "source": problem["sourceUrl"],
         "vibemathed_significance": significance,
+        "resolution": problem.get("resolution"),
     }
 
 
@@ -284,6 +287,9 @@ merged = [
 ]
 
 for achievement in merged:
+    significance = achievement["vibemathed_significance"]
+    if significance is not None:
+        achievement["tier"] = tier_for(significance)
     for old_title, (curated_title, curated_summary) in CURATED_EXISTING.items():
         if achievement["title"] in {old_title, curated_title}:
             achievement["title"] = curated_title
@@ -313,7 +319,7 @@ for problem in (
     if overlap_index is None:
         merged.append(incoming)
     else:
-        merged[overlap_index] = incoming
+        merged[overlap_index].update(incoming)
 
 with ACHIEVEMENTS_PATH.open("w") as file:
     json.dump(merged, file, indent=2, ensure_ascii=False)

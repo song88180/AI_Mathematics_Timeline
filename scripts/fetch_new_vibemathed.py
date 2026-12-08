@@ -3,7 +3,7 @@
 
 The output is a JSON array containing the original problem objects returned by
 the VibeMathed API. An achievement is included when its significance is at
-least the requested threshold and its solveDate is later than the latest date
+least the requested threshold and its solveDate is on or after the latest date
 already present in achievements.json. A month-only solveDate is also included
 when it falls in the same month as that latest achievement, because its exact
 ordering cannot be determined.
@@ -40,18 +40,17 @@ def parse_date(value: str) -> date:
 
 
 def is_possibly_newer(solve_date: str, latest_date: date) -> bool:
-    """Return whether solve_date is newer or cannot be ordered precisely.
+    """Return whether solve_date is on or after the cutoff date.
 
-    VibeMathed occasionally reports dates at month resolution (YYYY-MM). If
-    that month is the latest achievement's month, include the record because
-    it may have been solved after the latest precisely dated achievement.
+    If VibeMathed reports only YYYY-MM, include the cutoff month because the
+    exact day is unknown.
     """
     if len(solve_date) == 7:
         solve_month = parse_date(solve_date)
         latest_month = latest_date.replace(day=1)
         return solve_month >= latest_month
 
-    return parse_date(solve_date) > latest_date
+    return parse_date(solve_date) >= latest_date
 
 
 def most_recent_achievement_date(path: Path) -> date:
@@ -105,11 +104,11 @@ def filter_problems(
             continue
 
         try:
-            is_new = is_possibly_newer(solve_date, after)
+            is_in_range = is_possibly_newer(solve_date, after)
         except ValueError:
             continue
 
-        if is_new:
+        if is_in_range:
             filtered.append(problem)
 
     return sorted(filtered, key=lambda problem: parse_date(problem["solveDate"]))
@@ -168,7 +167,7 @@ def main() -> int:
 
     destination = "stdout" if output is None else str(output)
     print(
-        f"Wrote {len(problems)} achievement(s) solved after {latest_date} "
+        f"Wrote {len(problems)} achievement(s) solved on or after {latest_date} "
         f"to {destination}.",
         file=sys.stderr,
     )
